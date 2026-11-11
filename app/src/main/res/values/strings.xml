@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Technical Test ASP</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="email_wajib_diisi">Email wajib diisi</string>
+    <string name="format_email_tidak_valid">Format email tidak valid</string>
+    <string name="password_wajib_diisi">Password wajib diisi</string>
+    <string name="halo">Halo, %1$s</string>
+    <string name="logout">Logout</string>
+    <string name="sesi_telah_berakhir">Sesi Telah Berakhir</string>
+    <string name="sesi_telah_berakhir_deskripsi">Anda tidak melakukan aktivitas selama beberapa waktu. Silakan login kembali.</string>
+    <string name="login_kembali">Login Kembali</string>
+</resources>
